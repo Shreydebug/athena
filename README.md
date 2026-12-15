@@ -1,5 +1,11 @@
 # ATHENA — Crime Against Women in India, 2001–2021
 
+## Analytical scope and limitations
+
+Independent undergraduate data visualization project. The dashboard explores recorded crime counts, not population-adjusted incidence rates or estimates of underlying prevalence. Reporting practices, population differences and classification changes limit comparisons across regions and years.
+
+Ordinary least squares (OLS) trend projections extrapolate historical linear patterns. They are exploratory rather than validated predictions or causal estimates. The dataset source is identified below; an exact upstream dataset URL and independent forecast validation are not documented here.
+
 An analytics console for exploring, comparing and forecasting crime statistics
 against women in India (NCRB crimes against women dataset, 2001–2021).
 
